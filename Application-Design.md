@@ -71,4 +71,9 @@ This was we can then unmarshall (parse) an XML into its respective java object a
 During the porting process however, it was noticed that the latest G1128 contains certain errors that do not allow it to be parsed properly. These have been temporarily fixed but we need to inform the appropriate IALA committee to address that issue.
 
 Here is a list of the identified problems:
-* ServiceInstanceSchema.xsd: The '<coversAreas>' is declared with 'maxOccurs="unboudned"' but this is not allowed inside an '<all>' element. To fix this the 'maxOccurs' value was changes to 1 and the 'CoverageInfo' object's 'coversArea' was declared with 'maxOccurs="unboudned"'.
+* ServiceInstanceSchema.xsd: The defined namespace _xmlns:xs="http://www.w3.org/2001/XMLSchema"_ is never actually used.
+* ServiceInstanceSchema.xsd:The defined namespace _xmlns:ServiceDesignSchema="http://efficiensea2.org/maritime-cloud/service-registry/v1/ServiceDesignSchema.xsd"_
+* ServiceInstanceSchema.xsd: The targetNamespace references the S_erviceDesignSchema.xsd_ instead of the_ ServiceInstanceSchema.xsd_.
+* ServiceInstanceSchema.xsd: The _<coversAreas>_ is declared with _maxOccurs="unboudned"_ but this is not allowed inside an '<all>' element. To fix this the _maxOccurs_ value was changes to 1 and the _CoverageInfo_ object's _coversArea_ was declared with _maxOccurs="unboudned"_.
+* ServiceSpecificationSchema.xsd: The _S100Base:S100_Parameter_ type is not valid.
+* ServiceSpecificationSchema.xsd: The reference to the _S100FC:S100_FC_FeatureCatalogue_ type if invalid since this is an element itself... not an element type.
