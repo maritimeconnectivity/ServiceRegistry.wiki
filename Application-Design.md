@@ -73,6 +73,7 @@ This was we can then unmarshall (parse) an XML into its respective java object a
 During the porting process however, it was noticed that the latest G1128 contains certain errors that do not allow it to be parsed properly. These have been temporarily fixed but we need to inform the appropriate IALA committee to address that issue.
 
 Here is a list of the identified problems:
+* ServiceBaseTypesSchema.xsd: The target namespace for this is defined as _ServiceSpecificationSchema.xsd_!
 * ServiceInstanceSchema.xsd: The defined namespace _xmlns:xs="http://www.w3.org/2001/XMLSchema"_ is never actually used.
 * ServiceInstanceSchema.xsd:The defined namespace _xmlns:ServiceDesignSchema="http://efficiensea2.org/maritime-cloud/service-registry/v1/ServiceDesignSchema.xsd"_ is never actually used.
 * ServiceInstanceSchema.xsd: The targetNamespace references the _ServiceDesignSchema.xsd_ instead of the _ServiceInstanceSchema.xsd_.
