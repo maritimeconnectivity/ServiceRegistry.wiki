@@ -8,6 +8,7 @@ The application is being re-developed from scratch, based on the original implem
 
 Here are some sections that you can find some more information about the service:
 * [[Application Design]]
+* [[Front end part]]
 
 For more information on the design and progress of this project please contact:
 * Nikolaos Vastardis - Nikolaos.Vastardis@gla-rad.org
