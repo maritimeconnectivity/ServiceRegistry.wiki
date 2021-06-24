@@ -37,6 +37,8 @@ In practice however, the system will ask a couple of more data field. In a nutsh
 }
 ```
 
+These operations are based on the old implementation, but the do not necessarily make a lot of sense. Why would we need to provide the name of the instance as an argument and also inside the XML, since they XML value will eventually override the JSON field value?
+
 ## XML Controller
 Each instance is defined as an XML which is stored on a separate table in the database. 
 
