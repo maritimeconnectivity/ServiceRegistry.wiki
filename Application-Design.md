@@ -2,6 +2,8 @@ The Service Registry application in written in Java using the Springboot framewo
 
 It currently exposes a number of REST endpoints for creating and managing a list of published G1128-complient service instances.
 
+In terms of the database design, [PostgreSQL](https://www.postgresql.org/) has been chosen alongside the [PostGIS](https://postgis.net/) extension that allows geographical data to be stored and searched upon.
+
 In the previous implementation, the Service Registry also supported G1128 design and service specification but this functionality has been removed to allow for greater flexibility. Now you will only need to provided the MSR links to those specification when declaring an instance.
 
 ## Instance Controller
