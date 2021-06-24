@@ -60,3 +60,15 @@ The Doc Controller currently supports the following endpoints:
 * POST /api/docs: Allows users to create new doc and returns the auto-generated ID of the new entry
 * PUT /api/docs/{id}: Allows users to update the information of an existing doc
 * DELETE /api/docs/{id}: Allows users to delete an doc
+
+## G1128 Schemas
+To easily parse and validate the published XMLs, we need access to the G1128 schema specifications. To keep things tidy and allow for even more flexibility the G1128 schema specifications have been added as a separate POM dependency, called **G1128-Schemas**. The source file for this can be found in its own github repository [here](https://github.com/gla-rad/G1128-Schemas).
+
+The G1128-Schema package uses the G1128 XSD schema definitions and auto-gerates the POJOs for them through [JAXB](https://javaee.github.io/jaxb-v2/) (Java Architecture for XML Binding.
+
+This was we can then unmarshall (parse) an XML into its respective java object and then marshall (covert) it back to its XML representation much easier.
+
+During the porting process however, it was noticed that the latest G1128 contains certain errors that do not allow it to be parsed properly. These have been temporarily fixed but we need to inform the appropriate IALA committee to address that issue.
+
+Here is a list of the identified problems:
+* ServiceInstanceSchema.xsd: The '<coversAreas>' is declared with 'maxOccurs="unboudned"' but this is not allowed inside an '<all>' element. To fix this the 'maxOccurs' value was changes to 1 and the 'CoverageInfo' object's 'coversArea' was declared with 'maxOccurs="unboudned"'.
