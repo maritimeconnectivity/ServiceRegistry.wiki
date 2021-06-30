@@ -23,6 +23,7 @@ Adaptation of interface was required in order to take XML input on the left side
 * partial use of service instance object from API result - should be updated 
 * does the registration require a XML as mandatory?
 * who can have permission to change service status?
+* consistency of attributes in G1128 service instance schema and service instance class
 
 ## Future plans:
 * paging
