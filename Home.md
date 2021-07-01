@@ -6,6 +6,12 @@ The application is being re-developed from scratch, based on the original implem
 
 `https://github.com/maritimeconnectivity/mc-serviceregistry`
 
+Motivations of the reboot are listed below:
+* license issue with dependencies
+* reduced G1128 document type of interest for a single MSR instance - specifications and designs are expected to be stored in more stationary repository.
+* resolving potential security vulnerabilities
+* integration with the distributed ledger of public services
+
 Here are some sections that you can find some more information about the service:
 * [[Application Design]]
 * [[Management front end]]
