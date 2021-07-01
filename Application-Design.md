@@ -77,6 +77,6 @@ Here is a list of the identified problems:
 * ServiceInstanceSchema.xsd: The defined namespace _xmlns:xs="http://www.w3.org/2001/XMLSchema"_ is never actually used.
 * ServiceInstanceSchema.xsd:The defined namespace _xmlns:ServiceDesignSchema="http://efficiensea2.org/maritime-cloud/service-registry/v1/ServiceDesignSchema.xsd"_ is never actually used.
 * ServiceInstanceSchema.xsd: The targetNamespace references the _ServiceDesignSchema.xsd_ instead of the _ServiceInstanceSchema.xsd_.
-* ServiceInstanceSchema.xsd: The _<coversAreas>_ is declared with _maxOccurs="unboudned"_ but this is not allowed inside an '<all>' element. To fix this the _maxOccurs_ value was changes to 1 and the _CoverageInfo_ object's _coversArea_ was declared with _maxOccurs="unboudned"_.
+* ServiceInstanceSchema.xsd: The _<coversAreas>_ is declared with _maxOccurs="unbounded"_ but this is not allowed inside an '<all>' element. To fix this the _maxOccurs_ value was changes to 1 and the _CoverageInfo_ object's _coversArea_ was declared with _maxOccurs="unbounded"_.
 * ServiceSpecificationSchema.xsd: The _S100Base:S100_Parameter_ type is not valid.
 * ServiceSpecificationSchema.xsd: The reference to the _S100FC:S100_FC_FeatureCatalogue_ type if invalid since this is an element itself... not an element type.
