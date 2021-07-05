@@ -8,13 +8,14 @@ The application is being re-developed from scratch, based on the original implem
 
 Motivations of the reboot are listed below:
 * license issue with dependencies
-* reduced G1128 document type of interest for a single MSR instance - specifications and designs are expected to be stored in more stationary repository.
+* management of G1128 instance description only - specifications and designs are expected to be stored in more stationary repository.
 * resolving potential security vulnerabilities
 * integration with the distributed ledger of public services
 
 Here are some sections that you can find some more information about the service:
 * [[Application Design]]
 * [[Management front end]]
+* [[Open issues]]
 
 For more information on the design and progress of this project please contact:
 * Nikolaos Vastardis - Nikolaos.Vastardis@gla-rad.org
