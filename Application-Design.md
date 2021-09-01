@@ -73,10 +73,10 @@ This was we can then unmarshall (parse) an XML into its respective java object a
 During the porting process however, it was noticed that the latest G1128 contains certain errors that do not allow it to be parsed properly. These have been temporarily fixed but we need to inform the appropriate IALA committee to address that issue.
 
 Here is a list of the identified problems:
-* ServiceBaseTypesSchema.xsd: The target namespace for this is defined as _ServiceSpecificationSchema.xsd_!
-* ServiceInstanceSchema.xsd: The defined namespace _xmlns:xs="http://www.w3.org/2001/XMLSchema"_ is never actually used.
-* ServiceInstanceSchema.xsd:The defined namespace _xmlns:ServiceDesignSchema="http://efficiensea2.org/maritime-cloud/service-registry/v1/ServiceDesignSchema.xsd"_ is never actually used.
-* ServiceInstanceSchema.xsd: The targetNamespace references the _ServiceDesignSchema.xsd_ instead of the _ServiceInstanceSchema.xsd_.
-* ServiceInstanceSchema.xsd: The _<coversAreas>_ is declared with _maxOccurs="unbounded"_ but this is not allowed inside an '<all>' element. To fix this the _maxOccurs_ value was changes to 1 and the _CoverageInfo_ object's _coversArea_ was declared with _maxOccurs="unbounded"_.
-* ServiceSpecificationSchema.xsd: The _S100Base:S100_Parameter_ type is not valid.
-* ServiceSpecificationSchema.xsd: The reference to the _S100FC:S100_FC_FeatureCatalogue_ type if invalid since this is an element itself... not an element type.
+
+# ServiceSpecificationSchema.xsd
+** The “ValueTypeDataModelMapping” type of the specification contains a parameter element with type “S100Base:S100_Parameter” referencing the S100 standard. This is a problem however, since the “S100_Parameter” is not actually part of the “S100Base” XML schema definition.
+** The “ServiceDataModel” type of the specification contains an element with name “FeatureCatalogue” and type “S100Base:S100_FC_Catalogue”, referencing the “S100FC” XML schema definition. “S100_FC_Catalogue” however, is actually an element in that XSD file, not a type, hence the type reference is invalid. 
+
+# ServiceInstanceSchema.xsd
+** The defined “ServiceInstance” type contains an element with name “coversAreas” which is defined with the attributes “minOccurs=1” and “maxOccurs=unbounded”. This is not valid however inside an “<all></all>” statement, where “maxOccurs” can only have values up to one (1). To resolve that, we could change the referenced “ServiceInstanceSchema:CoverageInfo” type to have an unbounded number of cover area elements.
