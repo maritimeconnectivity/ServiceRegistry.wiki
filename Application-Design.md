@@ -74,9 +74,9 @@ During the porting process however, it was noticed that the latest G1128 contain
 
 Here is a list of the identified problems:
 
-# ServiceSpecificationSchema.xsd
-** The “ValueTypeDataModelMapping” type of the specification contains a parameter element with type “S100Base:S100_Parameter” referencing the S100 standard. This is a problem however, since the “S100_Parameter” is not actually part of the “S100Base” XML schema definition.
-** The “ServiceDataModel” type of the specification contains an element with name “FeatureCatalogue” and type “S100Base:S100_FC_Catalogue”, referencing the “S100FC” XML schema definition. “S100_FC_Catalogue” however, is actually an element in that XSD file, not a type, hence the type reference is invalid. 
+### ServiceSpecificationSchema.xsd
+* The “ValueTypeDataModelMapping” type of the specification contains a parameter element with type “S100Base:S100_Parameter” referencing the S100 standard. This is a problem however, since the “S100_Parameter” is not actually part of the “S100Base” XML schema definition.
+* The “ServiceDataModel” type of the specification contains an element with name “FeatureCatalogue” and type “S100Base:S100_FC_Catalogue”, referencing the “S100FC” XML schema definition. “S100_FC_Catalogue” however, is actually an element in that XSD file, not a type, hence the type reference is invalid. 
 
-# ServiceInstanceSchema.xsd
-** The defined “ServiceInstance” type contains an element with name “coversAreas” which is defined with the attributes “minOccurs=1” and “maxOccurs=unbounded”. This is not valid however inside an “<all></all>” statement, where “maxOccurs” can only have values up to one (1). To resolve that, we could change the referenced “ServiceInstanceSchema:CoverageInfo” type to have an unbounded number of cover area elements.
+### ServiceInstanceSchema.xsd
+* The defined “ServiceInstance” type contains an element with name “coversAreas” which is defined with the attributes “minOccurs=1” and “maxOccurs=unbounded”. This is not valid however inside an “<all></all>” statement, where “maxOccurs” can only have values up to one (1). To resolve that, we could change the referenced “ServiceInstanceSchema:CoverageInfo” type to have an unbounded number of cover area elements.
