@@ -3,6 +3,11 @@ This is a common location for the definition of the main use cases for the MCP S
 
 The scope of these use cases is not confined to the strict limits of the Service Registry, but also includes external MCP operations such as the global discoverability and the MCP trust system.
 
+# Terminology
+- MCP Service Registry or MSR: a standardized system for the discovery and documentation of services used within the maritime domain, at its conceptual level
+- MSR Service: an MSR instance
+- MSR Service Provider: an MSR instance operator
+- MCP domain: A designated group within the Maritime Connectivity Platform (MCP) encompassing related assets identified and managed by an MCP Identity Provider.
 
 # Use Cases
 This section presents some of the most significant use cases identified so far.
