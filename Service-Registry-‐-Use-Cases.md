@@ -24,7 +24,7 @@ An end-user is a registered user of a legitimate MCP instance. They intent to ma
 
 #### Actors
 * End-user (ECDIS, Route-Planning System or human mariner)
-* Service Registry of the end-user's MCP domain
+* MSR of the end-user's MCP domain
 * Maritime Information Service (such as for Navigational Warnings, AtoN information)
 
 #### Frequency of Use
@@ -37,7 +37,7 @@ Typically triggered when the end-user is planning for a trip in proximity to the
 * All actors support the SECOM _searchService_ interface.
 
 #### Ordinary Sequence
-1. User sends a search request to the service registry, including its route path and other criteria. 
+1. User sends a search request to the MSR, including its route path and other criteria. 
 2. The end-user's MSR searches its internal database and responds directly to the end-user with a list of the currently registered services that meet the provided criteria.
 3. The end-user will receive the service information list, which includes the endpoint information.
 4. The end-user will make a selection on which of the services it will contact.
@@ -54,14 +54,14 @@ The correct maritime information is received by the end-user.
 * **So that:** they can plan a route towards their remote destination.
  
 ### Description
-An end-user is a registered user of a legitimate MCP instance. They intent to make a trip towards a remote destination and will need maritime information (such as Navigational Warnings, AtoN information) regarding their pre-selected route. To find the appropriate services that can provide that information, the end-user performs a search query to their respective MSR submitting as query parameters their route path, and the service design MRN, which is compatible with their onboard equipment. Because of the nature of the trip, the end-user is aware of the need to perform a **global** search, .i.e. also search for the appropriate services in compatible MSRs other than their own.
+An end-user is a registered user of a legitimate MCP instance. They intent to make a trip towards a remote destination and will need maritime information (such as Navigational Warnings, AtoN information) regarding their pre-selected route. To find the appropriate services that can provide that information, the end-user performs a search query to their respective MSR submitting as query parameters their route path, and the service design MRN, which is compatible with their onboard equipment. Because of the nature of the trip, the end-user is aware of the need to perform a **global** search, .i.e. also search for the appropriate services in compatible Service Registries other than their own.
 
 #### Actors
 * End-user (ECDIS, Route-Planning System or human mariner)
-* Service Registry of the end-user's MCP domain
+* MSR of the end-user's MCP domain
 * Global MCP Search Platform
-* Service Registry of different MCP domain
-* Maritime Information Service (such as for Navigational Warnings, AtoN information) in different MSR domain
+* MSR of different MCP domain
+* Maritime Information Service (such as for Navigational Warnings, AtoN information) in different MCP domain
 
 #### Frequency of Use
 Typically triggered when the end-user is planning for a trip far away from their base of operations.
@@ -73,8 +73,8 @@ Typically triggered when the end-user is planning for a trip far away from their
 * All actors support the SECOM _searchService_ interface.
 
 #### Ordinary Sequence
-1. User sends a search request to the service registry, including its route path and other criteria. 
-2. The end-user's search request includes a indication that requests from the contacted MSR to perform a **global* search.
+1. User sends a search request to the MSR, including its route path and other criteria. 
+2. The end-user's search request includes a indication that the MSR should perform a **global* search.
 3. The end-user's MSR searches its internal database but does not find a matching registered entry.
 4. The end-user's MSR propagates the search request (along with the geospatial description of the route?) to the Global MSR Search Platform.
 5. The Global MCP Search Platform will search for other interconnected MSRs that might have services that meet the requirements specified in the received request.
