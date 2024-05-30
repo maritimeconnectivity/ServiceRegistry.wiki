@@ -28,7 +28,7 @@ An end-user is a registered user of a legitimate MCP instance. They intent to ma
 * Maritime Information Service (such as for Navigational Warnings, AtoN information)
 
 #### Frequency of Use
-Typically triggered when the end-user is planning for a trip in close proximity to their base of operations.
+Typically triggered when the end-user is planning for a trip in proximity to their base of operations.
 
 #### Pre-Conditions
 * The end-user is registered with a legitimate MCP instance.
