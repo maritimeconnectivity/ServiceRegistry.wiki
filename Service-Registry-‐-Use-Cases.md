@@ -15,7 +15,7 @@ The **end-user** reference describes all human non non-human (machine) maritime 
 
 
 ## Use Case 1
-* **Who:** An end-user performs a well-defined service search for service
+* **Who:** An end-user registered with a legitimate MCP instance
 * **Wants to:** perform a search for a service located in the same MCP domain
 * **So that:** they can plan a route towards their nearby destination.
  
@@ -49,7 +49,7 @@ The correct maritime information is received by the end-user.
 
 
 ## Use Case 2
-* **Who:** An end-user performs a well-defined service search for service
+* **Who:** An end-user registered with a legitimate MCP instance
 * **Wants to:** perform a search for a service located in a different MCP domain
 * **So that:** they can plan a route towards their remote destination.
  
@@ -59,7 +59,7 @@ An end-user is a registered user of a legitimate MCP instance. They intent to ma
 #### Actors
 * End-user (ECDIS, Route-Planning System or human mariner)
 * Service Registry of the end-user's MCP domain
-* Global MSR Search Platform
+* Global MCP Search Platform
 * Service Registry of different MCP domain
 * Maritime Information Service (such as for Navigational Warnings, AtoN information) in different MSR domain
 
@@ -77,9 +77,9 @@ Typically triggered when the end-user is planning for a trip far away from their
 2. The end-user's search request includes a indication that requests from the contacted MSR to perform a **global* search.
 3. The end-user's MSR searches its internal database but does not find a matching registered entry.
 4. The end-user's MSR propagates the search request (along with the geospatial description of the route?) to the Global MSR Search Platform.
-5. The Global MSR Search Platform will search for other interconnected MSRs that might have services that meet the requirements specified in the received request.
-6. The Global MSR Search Platform will respond with the identifiers and contact information of the MSRs in other MCP domains that are at least likely to contain information relevant to the end-user's request.
-7. The end-user's MSR will propagate the user-user's search request to the MSRs identified by the Global MSR Search Platform.
+5. The Global MCP Search Platform will search for other interconnected MSRs that might have services that meet the requirements specified in the received request.
+6. The Global MCP Search Platform will respond with the identifiers and contact information of the MSRs in other MCP domains that are at least likely to contain information relevant to the end-user's request.
+7. The end-user's MSR will propagate the user-user's search request to the MSRs identified by the Global MCP Search Platform.
 8. The end-user's MSR will collect all valid responses and compile a single list of search response entries.
 9. The end-user will receive the service information list, which includes the endpoint information.
 10. The end-user will make a selection on which of the services it will contact.
