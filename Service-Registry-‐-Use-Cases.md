@@ -44,7 +44,7 @@ Typically triggered when the end-user is planning for a trip in proximity to the
 5. The end-user will contact the selected maritime information service.
 6. The data is rendered and displayed to the user.
 
-### Post-Conditions
+#### Post-Conditions
 The correct maritime information is received by the end-user.
 
 
@@ -86,7 +86,7 @@ Typically triggered when the end-user is planning for a trip far away from their
 11. The end-user will contact the selected maritime information service.
 12. The data is rendered and displayed to the user.
 
-### Post-Conditions
+#### Post-Conditions
 The correct maritime information is received by the end-user.
 
 # Comments
