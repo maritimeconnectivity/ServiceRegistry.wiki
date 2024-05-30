@@ -88,3 +88,5 @@ Typically triggered when the end-user is planning for a trip far away from their
 The correct maritime information is received by the end-user.
 
 # Comments
+## Small title - Nikolaos Vastardis
+Since this is a wiki, we can't add comments here but we can still make it work maybe but adding our comments in the bottom of the page. :)
