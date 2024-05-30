@@ -7,7 +7,9 @@ The scope of these use cases is not confined to the strict limits of the Service
 # Use Cases
 This section presents some of the most significant use cases identified so far.
 
-In this context the **MCP domain** is defined as all the components, services and information included in a single MCP instance. The communication between MCP domains is assumed to exist in a technology agnostic manner, so that it does not bind the established use cases to a single technology, such as the blockchain-based implementation of the MCP ledger.
+In this context the **MCP domain** is defined as all the components, services and information included in a single MCP instance.
+
+The communication between MCP domains is assumed to exist in a technology agnostic manner, so that it does not bind the established use cases to a single technology, such as the blockchain-based implementation of the MCP ledger. To define this technology agnostic inter-operation between the different MCP instance we will be refering to the **Global MCP Search Platform**.
 
 The **end-user** reference describes all human non non-human (machine) maritime actors that can operate as clients and request information from the Service Registry. Therefore in some of the following use-case definitions, the client might be not be referred to as an end-user, but with another more specific title, e.g. the planning office etc.
 
