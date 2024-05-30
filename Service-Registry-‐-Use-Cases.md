@@ -79,10 +79,10 @@ Typically triggered when the end-user is planning for a trip far away from their
 6. The Global MSR Search Platform will respond with the identifiers and contact information of the MSRs in other MCP domains that are at least likely to contain information relevant to the end-user's request.
 7. The end-user's MSR will propagate the user-user's search request to the MSRs identified by the Global MSR Search Platform.
 8. The end-user's MSR will collect all valid responses and compile a single list of search response entries.
-3. The end-user will receive the service information list, which includes the endpoint information.
-3. The end-user will make a selection on which of the services it will contact.
-4. The end-user will contact the selected maritime information service.
-5. The data is rendered and displayed to the user.
+9. The end-user will receive the service information list, which includes the endpoint information.
+10. The end-user will make a selection on which of the services it will contact.
+11. The end-user will contact the selected maritime information service.
+12. The data is rendered and displayed to the user.
 
-###= Post-Conditions
+### Post-Conditions
 The correct maritime information is received by the end-user.
