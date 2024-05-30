@@ -1,7 +1,7 @@
 # Introduction
 This is a common location for the definition of the main use cases for the MCP Service Registry. 
 
-The scope of these use cases is not confined to the strict limits of the Service Registry, but also include external MCP operations such as the global discoverability and the MCP trust system.
+The scope of these use cases is not confined to the strict limits of the Service Registry, but also includes external MCP operations such as the global discoverability and the MCP trust system.
 
 
 # Use Cases
