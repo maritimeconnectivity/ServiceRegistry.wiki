@@ -6,8 +6,8 @@ The scope of these use cases is not confined to the strict limits of the Service
 # Terminology
 - MCP Service Registry or MSR: a standardized system for the discovery and documentation of services used within the maritime domain, at its conceptual level
 - MSR Service: an MSR instance
-- MSR Service Provider: an MSR instance operator
-- MCP domain: A designated group within the Maritime Connectivity Platform (MCP) encompassing related assets identified and managed by an MCP Identity Provider.
+- MSR Service Provider: an MSR instance operator within a MCP domain
+- MCP domain: A designated group within the Maritime Connectivity Platform (MCP) encompassing related assets identified and managed by an MCP Identity Provider
 
 # Use Cases
 This section presents some of the most significant use cases identified so far.
@@ -29,7 +29,7 @@ An end-user is a registered user of a legitimate MCP instance. They intent to ma
 
 #### Actors
 * End-user (ECDIS, Route-Planning System or human mariner)
-* MSR of the end-user's MCP domain
+* MSR Service of the end-user's MCP domain
 * Maritime Information Service (such as for Navigational Warnings, AtoN information)
 
 #### Frequency of Use
@@ -63,9 +63,9 @@ An end-user is a registered user of a legitimate MCP instance. They intent to ma
 
 #### Actors
 * End-user (ECDIS, Route-Planning System or human mariner)
-* MSR of the end-user's MCP domain
+* MSR Service of the end-user's MCP domain
 * Global MCP Search Platform
-* MSR of different MCP domain
+* MSR Service from other MSR Service Provider
 * Maritime Information Service (such as for Navigational Warnings, AtoN information) in different MCP domain
 
 #### Frequency of Use
