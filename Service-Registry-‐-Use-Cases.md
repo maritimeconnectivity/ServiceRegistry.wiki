@@ -34,7 +34,7 @@ Typically triggered when the end-user is planning for a trip in proximity to the
 * The end-user is registered with a legitimate MCP instance.
 * The end-user's MCP instance already includes in its domain at least one service that meets the end-user's requirements.
 * The end-user maintains connectivity throughout the whole operation.
-* All actors supports the SECOM _searchService_ interface.
+* All actors support the SECOM _searchService_ interface.
 
 #### Ordinary Sequence
 1. User sends a search request to the service registry, including its route path and other criteria. 
@@ -70,7 +70,7 @@ Typically triggered when the end-user is planning for a trip far away from their
 * The end-user is registered with a legitimate MCP instance.
 * The end-user's MCP instance is interconnected with a compatible instance that does include in its domain a service that meets the end-user's requirements.
 * The end-user maintains connectivity throughout the whole operation.
-* All actors supports the SECOM _searchService_ interface.
+* All actors support the SECOM _searchService_ interface.
 
 #### Ordinary Sequence
 1. User sends a search request to the service registry, including its route path and other criteria. 
