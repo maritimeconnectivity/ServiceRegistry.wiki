@@ -74,10 +74,10 @@ Typically triggered when the end-user is planning for a trip far away from their
 
 #### Ordinary Sequence
 1. User sends a search request to the MSR, including its route path and other criteria. 
-2. The end-user's search request includes a indication that the MSR should perform a **global* search.
+2. The end-user's search request includes a indication that the MSR should perform a *global* search.
 3. The end-user's MSR searches its internal database but does not find a matching registered entry.
-4. The end-user's MSR propagates the search request (along with the geospatial description of the route?) to the Global MSR Search Platform.
-5. The Global MCP Search Platform will search for other interconnected MSRs that might have services that meet the requirements specified in the received request.
+4. The end-user's MSR propagates the search request (along with the geospatial description of the route?) to the Global MCP Search Platform.
+5. The Global MCP Search Platform will search for other interconnected MSRs, which might have services that meet the requirements specified in the received request.
 6. The Global MCP Search Platform will respond with the identifiers and contact information of the MSRs in other MCP domains that are at least likely to contain information relevant to the end-user's request.
 7. The end-user's MSR will propagate the user-user's search request to the MSRs identified by the Global MCP Search Platform.
 8. The end-user's MSR will collect all valid responses and compile a single list of search response entries.
