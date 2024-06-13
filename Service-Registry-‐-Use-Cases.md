@@ -8,6 +8,7 @@ The scope of these use cases is not confined to the strict limits of the Service
 - MSR Service: an MSR instance
 - MSR Service Provider: an MSR instance operator within a MCP domain
 - MCP domain: A designated group within the Maritime Connectivity Platform (MCP) encompassing related assets identified and managed by an MCP Identity Provider
+- MSR Search Domain
 
 # Use Cases
 This section presents some of the most significant use cases identified so far.
